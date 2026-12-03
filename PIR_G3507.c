@@ -37,7 +37,7 @@
 #define POLL_DELAY_CYCLES   (CPUCLK_FREQ / 1000 * POLL_PERIOD_MS)
 
 /* External LEDs stay ON this long after the last PIR threshold crossing */
-#define MOTION_HOLD_MS      (2000)
+#define MOTION_HOLD_MS      (60000)
 #define MOTION_HOLD_TICKS   (MOTION_HOLD_MS / POLL_PERIOD_MS)
 
 #define EXT_LEDS_PINS (GPIO_EXT_LEDS_LED_PA28_PIN | GPIO_EXT_LEDS_LED_PA31_PIN)
